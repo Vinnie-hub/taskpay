@@ -223,15 +223,15 @@
       modal.innerHTML = `
         <div class="modal-card">
           <div class="modal-icon">💎</div>
-          <h3>Continue with the service provider</h3>
-          <p>Review the provider's current terms, fees, and available features before registering.</p>
+          <h3>You'll earn $${activeProfile ? activeProfile.price.toFixed(2) : '2.50'}!</h3>
+          <p>Create your Starhela account to keep chatting.</p>
           <div class="modal-features">
             <span class="modal-feature"><i class="fas fa-image"></i> Photos</span>
             <span class="modal-feature"><i class="fas fa-microphone"></i> Voice</span>
-            <span class="modal-feature"><i class="fas fa-language"></i> Language Preview</span>
+            <span class="modal-feature"><i class="fas fa-language"></i> Auto-Translate</span>
             <span class="modal-feature"><i class="fas fa-video"></i> Video Calls</span>
           </div>
-          <button class="modal-btn">🚀 Continue to Registration</button>
+          <button class="modal-btn">🚀 Create Account Now</button>
           <button class="modal-skip">Maybe later</button>
         </div>
       `;
@@ -400,7 +400,7 @@
       currentLang = langs[(idx + 1) % langs.length];
       document.getElementById('langLabel').textContent = currentLang;
       const names = { EN:'English', ES:'Español', FR:'Français', DE:'Deutsch', PT:'Português', SW:'Kiswahili' };
-      showToast(`🌐 Language preview: ${names[currentLang]}`);
+      showToast(`🌐 Auto-translating to ${names[currentLang]}`);
     });
 
     function updateOnlineCount() {

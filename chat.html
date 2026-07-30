@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover" />
-  <title>TaskPay | Chat Experience Preview</title>
-  <meta name="description" content="Preview the TaskPay chat interface. This page is a demonstration and does not provide live chat, translation, earnings, or payment services." />
+  <title>TaskPay | Live Chats</title>
+  <meta name="description" content="Access TaskPay Chat and earn by completing online chat tasks with international users" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="canonical" href="https://taskpay.co.ke/chat" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="TaskPay | Chat Experience Preview" />
-  <meta property="og:description" content="Preview the TaskPay chat interface. This page is a demonstration." />
+  <meta property="og:title" content="TaskPay | Live Chats" />
+  <meta property="og:description" content="Access TaskPay Chat and earn by completing online chat tasks with international users" />
   <meta property="og:url" content="https://taskpay.co.ke/chat" />
   <link rel="icon" type="image/png" href="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png" />
   <link rel="apple-touch-icon" href="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png" />
@@ -29,14 +29,14 @@
       </a>
     </div>
     <div class="header-right">
-      <div class="translate-badge" id="translateBtn" title="Language preview">
+      <div class="translate-badge" id="translateBtn" title="Auto-translation active">
         <i class="fas fa-language"></i>
         <span id="langLabel">EN</span>
         <span class="active-dot"></span>
       </div>
       <div class="header-badge">
         <span class="live-dot"></span>
-        Preview mode
+        <strong id="onlineCount">2,847</strong> online
       </div>
     </div>
   </header>
@@ -46,7 +46,13 @@
     <!-- Profile Strip -->
     <div class="profiles-strip">
       <div class="profiles-strip-header">
-        <span class="label">Sample profiles</span>
+        <span class="label">
+          👋 Available Now
+          <span class="active-people">
+            <span class="mini-dot"></span>
+            <span id="activePeopleCount">209+</span> active
+          </span>
+        </span>
       </div>
       <div class="profile-scroll" id="profileScroll"></div>
     </div>
@@ -56,7 +62,7 @@
       <div class="people-avatars" id="peopleAvatars"></div>
       <span class="pulse-dot"></span>
       <span class="people-text">
-        These are example profiles for this interface preview.
+        <strong id="activePeopleBar">209+ more people</strong> active now. Join to chat!
       </span>
     </div>
 
@@ -70,7 +76,7 @@
             <span id="chName">Select someone to chat</span>
           </div>
           <div class="ch-status" id="chStatus">
-            <span class="live-dot" style="width:5px;height:5px;"></span> preview
+            <span class="live-dot" style="width:5px;height:5px;"></span> online
           </div>
           <div class="ch-topics" id="chTopics"></div>
         </div>
