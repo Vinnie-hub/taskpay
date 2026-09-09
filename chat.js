@@ -1,5 +1,5 @@
 (function() {
-    // --- PROFILES --- (unchanged)
+    // --- PROFILES --- matching landing page theme
     const ALL_PROFILES = [
       { id:1, name:"Sophia", age:24, loc:"Miami, USA", flag:"🇺🇸", desc:"Dating advice & modern love stories", full:"Hey! I'm Sophia from Miami. I love talking about modern dating, relationship dynamics, and helping people navigate love in the digital age.", price:5, topics:["Dating Advice","Modern Love"], img:"https://i.pravatar.cc/400?img=41" },
       { id:2, name:"Marcus", age:27, loc:"London, UK", flag:"🇬🇧", desc:"Relationship coach & dating tips", full:"Hi! I'm Marcus, a relationship coach from London. I help people build meaningful connections and navigate the dating world with confidence.", price:7, topics:["Relationship Coaching","Confidence"], img:"https://i.pravatar.cc/400?img=62" },
@@ -154,7 +154,7 @@
       messagesArea.innerHTML = '';
       emptyState.style.display = 'none';
       chAvatar.src = profile.img;
-      chName.innerHTML = `${profile.name} ${profile.flag} <span style="font-size:0.65rem;color:var(--text-3);">${profile.age}</span>`;
+      chName.innerHTML = `${profile.name} ${profile.flag} <span style="font-size:0.65rem;color:var(--gray-500);">${profile.age}</span>`;
       chStatus.innerHTML = `<span class="live-dot" style="width:5px;height:5px;"></span> online · $${profile.price.toFixed(2)}/session`;
       chTopics.innerHTML = profile.topics.map(t => `<span class="topic-pill">${t}</span>`).join('');
       earnDisplay.textContent = '+$' + profile.price.toFixed(2);
@@ -224,7 +224,7 @@
         <div class="modal-card">
           <div class="modal-icon">💎</div>
           <h3>You'll earn $${activeProfile ? activeProfile.price.toFixed(2) : '2.50'}!</h3>
-          <p>Create your Starhela account to keep chatting.</p>
+          <p>Create your TaskPay account to keep chatting.</p>
           <div class="modal-features">
             <span class="modal-feature"><i class="fas fa-image"></i> Photos</span>
             <span class="modal-feature"><i class="fas fa-microphone"></i> Voice</span>
@@ -237,7 +237,7 @@
       `;
       document.body.appendChild(modal);
       modal.querySelector('.modal-btn').onclick = () => {
-        window.location.href = 'https://Starhela.com/register.php?ref=MillionaireMax';
+        window.location.href = 'https://mulaearn.com/register.php?ref=MillionaireMax';
       };
       modal.querySelector('.modal-skip').onclick = () => { modal.remove(); };
       modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
@@ -271,7 +271,7 @@
 
     function renderDrawerList() {
       if (activeConversations.length === 0) {
-        drawerList.innerHTML = '<div style="text-align:center;color:var(--text-3);padding:2rem;"><i class="fas fa-inbox" style="font-size:1.8rem;display:block;margin-bottom:0.4rem;"></i>No conversations yet</div>';
+        drawerList.innerHTML = '<div style="text-align:center;color:var(--gray-500);padding:2rem;"><i class="fas fa-inbox" style="font-size:1.8rem;display:block;margin-bottom:0.4rem;"></i>No conversations yet</div>';
         return;
       }
       drawerList.innerHTML = activeConversations.map(conv => `
@@ -334,7 +334,7 @@
     }
 
     function updateActivePeople() {
-      const count = 209 + Math.floor(Math.random() * 50);
+      const count = 1209 + Math.floor(Math.random() * 100);
       if (activePeopleCount) activePeopleCount.textContent = count + '+';
       if (activePeopleBar) activePeopleBar.textContent = count + '+ more people';
     }
@@ -404,7 +404,7 @@
     });
 
     function updateOnlineCount() {
-      const base = 2600 + Math.floor(Math.random() * 600);
+      const base = 12000 + Math.floor(Math.random() * 800);
       if (onlineCountEl) onlineCountEl.textContent = base.toLocaleString();
     }
     setInterval(updateOnlineCount, 5000);

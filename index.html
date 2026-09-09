@@ -14,7 +14,7 @@
     />
     <meta
       name="keywords"
-      content="TaskPay Kenya, earn money online Kenya, online jobs Kenya, chat jobs Kenya, work from home Kenya, M-Pesa payouts, earn from phone Kenya, online income Kenya, side hustle Kenya, earn daily Kenya, get paid to chat, remote jobs Kenya, Starhela Kenya, chat with foreigners and get paid, online earning platforms Kenya, online gigs Kenya, earn KES daily, M-Pesa withdrawal jobs, chat and earn Kenya, earn money chatting Africa, online side hustles Kenya"
+      content="TaskPay Kenya, earn money online Kenya, online jobs Kenya, chat jobs Kenya, work from home Kenya, M-Pesa payouts, earn from phone Kenya, online income Kenya, side hustle Kenya, earn daily Kenya, get paid to chat, remote jobs Kenya, mulaearn Kenya, chat with foreigners and get paid, online earning platforms Kenya, online gigs Kenya, earn KES daily, M-Pesa withdrawal jobs, chat and earn Kenya, earn money chatting Africa, online side hustles Kenya"
     />
     <link rel="canonical" href="https://taskpay.co.ke/" />
     <link rel="alternate" hreflang="en-ke" href="https://taskpay.co.ke/" />
@@ -69,7 +69,7 @@
       href="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png"
     />
     <link rel="preconnect" href="https://res.cloudinary.com" crossorigin />
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
     <script type="application/ld+json">
       {
@@ -208,42 +208,36 @@
         ]
       }
     </script>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Loader -->
-    <div id="loader">
-      <div class="spinner"></div>
-      <div class="brand">TASK<em>PAY</em></div>
-    </div>
-
-    <!-- Navbar -->
-    <nav class="navbar">
-      <div class="container">
+    <!-- ═══════════════ HEADER ═══════════════ -->
+    <header class="header">
+      <div class="container header-inner">
         <a href="/" class="nav-logo">
           <img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png" alt="TaskPay" />
-          <span>TASK<em>PAY</em></span>
+          <div>
+            <div class="header-logo-name">TASK<em>PAY</em></div>
+            <div class="header-logo-tagline">Get paid to chat</div>
+          </div>
         </a>
-        <div class="nav-links">
-          <a href="#how">How It Works</a>
-          <a href="#earn">Ways to Earn</a>
-          <a href="#topics">Topics</a>
-          <a href="#faq">FAQ</a>
-        </div>
-        <div class="nav-actions">
-          <a href="https://starhela.com/login" target="_blank" class="btn btn-outline" style="border-color:rgba(255,255,255,0.15);color:rgba(255,255,255,0.8);">Login</a>
-          <a href="https://Starhela.com/register.php?ref=MillionaireMax" target="_blank" class="btn btn-primary">Join Now</a>
-          <button class="hamburger" id="hamburger" aria-label="Menu">
-            <span></span><span></span><span></span>
-          </button>
+        <div class="header-right">
+          <div class="header-online" aria-live="polite">
+            <span class="header-online-dot"></span>
+            <span><span class="header-online-count" id="headerOnlineCount">12,547</span> online</span>
+          </div>
+          <a href="https://mulaearn.com/register.php?ref=millionairemax" target="_blank" class="btn btn-primary">
+            <i class="fas fa-user-plus"></i> <span class="signup-text">Sign Up</span>
+          </a>
         </div>
       </div>
-    </nav>
+    </header>
 
-    <!-- Hero -->
+    <!-- ═══════════════ HERO ═══════════════ -->
     <section class="hero">
       <div class="container">
         <div class="hero-content">
-          <div class="badge"><i class="fas fa-circle" style="font-size:0.4rem;"></i> Live — <strong id="onlineCount">2,847</strong>active chatters</div>
+          <span class="badge"><i class="fas fa-shield-alt"></i> Trusted by 80,000+ Africans</span>
           <h1>Earn money <br /><span class="gradient-text">by chatting</span> with the world</h1>
           <p>Chat with people from UK, USA, Canada, Qatar &amp; 100+ countries — from your phone, on your schedule.</p>
           <div class="hero-stats">
@@ -253,8 +247,8 @@
             <span class="stat"><i class="fas fa-clock"></i> Daily Payouts</span>
           </div>
           <div class="hero-buttons">
-            <a href="chat" class="btn btn-success"><i class="fas fa-comment-dots"></i> Chat Now</a>
-            <a href="https://Starhela.com/register.php?ref=MillionaireMax" target="_blank" class="btn btn-primary"><i class="fas fa-user-plus"></i> Create Account</a>
+            <a href="chat" class="btn btn-success btn-lg"><i class="fas fa-comment-dots"></i> Chat Now</a>
+            <a href="https://mulaearn.com/register.php?ref=MillionaireMax" target="_blank" class="btn btn-primary btn-lg"><i class="fas fa-user-plus"></i> Create Account</a>
           </div>
           <div class="hero-flags">
             <span class="flag">🇰🇪 Kenya <strong>KSH 1K–2K</strong></span>
@@ -268,110 +262,58 @@
 
         <!-- Hero Card -->
         <div class="hero-card">
-          <img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779103094/taskpay-hero_o4vfaq.png" alt="Chat and earn" loading="lazy" />
+          <img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779103094/taskpay-hero_o4vfaq.png" alt="Chat and earn with TaskPay" loading="lazy" />
           <div class="hero-card-body">
-            <div class="row">
-              <div class="item"><div class="val">4.6★</div><div class="lbl">Rating</div></div>
-              <div class="item"><div class="val green">$2–$8</div><div class="lbl">Per Session</div></div>
-              <div class="item"><div class="val purple">5×</div><div class="lbl">Ways to Earn</div></div>
-              <div class="item"><div class="val">Daily</div><div class="lbl">Payouts</div></div>
-            </div>
-            <a href="chat" class="btn btn-success"><i class="fas fa-comment-dots"></i> Start Chatting Now</a>
-          </div>
-          <div class="calc">
-            <div class="label">💰 Estimate your earnings</div>
-            <div class="row">
-              <span class="lbl">Chats / day</span>
-              <input type="range" id="cChats" min="1" max="10" value="4" />
-              <span class="val" id="cChatsV">4</span>
-            </div>
-            <div class="row">
-              <span class="lbl">Rate / hr</span>
-              <input type="range" id="cRate" min="2" max="8" value="4" />
-              <span class="val" id="cRateV">$4</span>
-            </div>
-            <div class="result">
-              <span class="lbl">Monthly estimate (30 days)</span>
-              <span class="val" id="cResult">$480</span>
-            </div>
-          </div>
-          <div style="padding:0.75rem 1.5rem 1.25rem;display:flex;gap:0.5rem;flex-wrap:wrap;">
-            <a href="chat" class="btn btn-success" style="flex:1;justify-content:center;"><i class="fas fa-comment-dots"></i> Live Chats</a>
-            <a href="https://Starhela.com/register.php?ref=MillionaireMax" target="_blank" class="btn btn-outline" style="flex:1;justify-content:center;">Register</a>
+            <a href="chat" class="btn btn-success" style="width: 100%;">
+              <i class="fas fa-comment-dots"></i> Start Chatting Now
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- How It Works -->
-    <section class="section how-section" id="how">
-      <div class="container">
-        <div class="text-center">
-          <div class="badge" style="margin:0 auto 0.75rem;"><i class="fas fa-circle" style="font-size:0.4rem;"></i> Simple Process</div>
-          <h2 class="section-title">Start earning in <span class="gradient-text">3 easy steps</span></h2>
-          <p class="section-sub mx-auto">From zero to your first conversation in under an hour.</p>
-        </div>
-        <div class="steps">
-          <div class="step">
-            <div class="num">1</div>
-            <h3>Register Your Account</h3>
-            <p>Create your profile with a one-time activation fee. Instantly unlocks access to clients worldwide.</p>
-            <span class="tag"><i class="fas fa-check"></i> One-time — no recurring fees</span>
-          </div>
-          <div class="step">
-            <div class="num">2</div>
-            <h3>Accept Chat Requests</h3>
-            <p>Clients from UK, USA, Canada &amp; more send requests. Accept, have a real conversation, and earn.</p>
-            <span class="tag"><i class="fas fa-comment"></i> 5 ways to earn per chat</span>
-          </div>
-          <div class="step">
-            <div class="num">3</div>
-            <h3>Earn &amp; Withdraw Daily</h3>
-            <p>Withdraw daily to M-Pesa, PayPal, MTN Money, or Airtel Money — zero fees.</p>
-            <span class="tag"><i class="fas fa-dollar-sign"></i> Zero withdrawal fees</span>
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- ═══════════════ LIVE PROFILES ═══════════════ -->
+    <div class="container section">
+      <div class="section-heading">💬 Live Foreigners <span class="live-green">Online Now</span></div>
+      <div class="section-sub">Tap any profile to start a paid chat — they're waiting!</div>
+      <div class="profiles-grid" id="profilesGrid"></div>
+      <a href="https://mulaearn.com/register.php?ref=millionairemax" target="_blank" class="more-link">
+        👉 <span class="count-badge" id="moreCountBadge">+12,247</span> more active foreigners — join to chat now
+      </a>
+    </div>
 
-    <!-- Earn Methods -->
-    <section class="section earn-section" id="earn">
-      <div class="container">
-        <div class="text-center">
-          <div class="badge" style="margin:0 auto 0.75rem;"><i class="fas fa-circle" style="font-size:0.4rem;"></i> Maximize Your Income</div>
-          <h2 class="section-title">Five ways to <span class="gradient-text">earn</span></h2>
-          <p class="section-sub mx-auto">Most platforms pay one way. TaskPay pays five. Combine methods to maximize every conversation.</p>
-        </div>
-        <div class="earn-grid">
-          <div class="earn-card"><div class="icon">⏰</div><div class="title">Earn Per Hour</div><div class="rate">$2–$8 / hr</div><p>Auto-tracked earnings for every hour of conversation. The more you chat, the more you earn.</p><div class="foot"><i class="fas fa-bolt"></i> Auto-tracked</div></div>
-          <div class="earn-card"><div class="icon">💬</div><div class="title">Earn Per Message</div><div class="rate">Every reply pays</div><p>Get paid for each message sent. Balance updates instantly with every reply.</p><div class="foot"><i class="fas fa-bolt"></i> Instant update</div></div>
-          <div class="earn-card"><div class="icon">📋</div><div class="title">Earn Per Session</div><div class="rate">$2–$4 per session</div><p>Complete full chat sessions (20–60 min) and receive a flat payment on completion.</p><div class="foot"><i class="fas fa-bolt"></i> Paid on completion</div></div>
-          <div class="earn-card"><div class="icon">🎁</div><div class="title">Tips &amp; Bonuses</div><div class="rate gold">Extra on top</div><p>Satisfied clients leave voluntary tips — added on top of your base earnings.</p><div class="foot"><i class="fas fa-bolt"></i> On top of base pay</div></div>
-          <div class="earn-card"><div class="icon">🏆</div><div class="title">Daily Rewards</div><div class="rate red">Consistency pays extra</div><p>Stay active and earn daily streak bonuses. The longer your streak, the higher the reward.</p><div class="foot"><i class="fas fa-bolt"></i> Streak bonuses</div></div>
-        </div>
+    <!-- ═══════════════ HOW IT WORKS ═══════════════ -->
+    <section class="container section" id="how-it-works">
+      <div class="section-heading" style="margin-bottom: 6px;">
+        How <span style="color: var(--teal-700);">TaskPay</span> Works
       </div>
-    </section>
-
-    <!-- Topics -->
-    <section class="section topics-section" id="topics">
-      <div class="container">
-        <div class="text-center">
-          <div class="badge" style="margin:0 auto 0.75rem;"><i class="fas fa-circle" style="font-size:0.4rem;"></i> Chat Topics</div>
-          <h2 class="section-title">What do you <span class="gradient-text">chat about?</span></h2>
-          <p class="section-sub mx-auto">Build international friendships, learn about different cultures, share life experiences, and create meaningful connections.</p>
-        </div>
-        <div class="swahili-note">
-          <div class="icon"><i class="fas fa-language"></i></div>
-          <div>
-            <h4>🇰🇪🇹🇿 Unaweza Kuzungumza Kiswahili!</h4>
-            <p>You can chat entirely in <strong>Kiswahili</strong> — clients from UK, USA, Canada and other countries automatically receive your messages translated into their language. No language barriers. Just chat naturally and earn!</p>
+      <p class="section-sub" style="max-width: 600px; margin: 0 auto 30px;">
+        Start earning in just 3 simple steps — perfect for anyone looking for flexible income.
+      </p>
+      <div class="steps-container">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Create Your Profile</h3>
+            <p>Sign up in 2 minutes with your phone number. No experience needed.</p>
+            <div class="text-sm text-muted"><i class="fas fa-check-circle text-success"></i> Only $4 activation</div>
           </div>
         </div>
-        <div class="topics-grid">
-          <div class="topic-card"><div class="icon"><i class="fas fa-plane"></i></div><div class="cat">Language Tutoring</div><h4>Teach foreigners Swahili</h4><p>Teach Kiswahili and other African languages with global learners eager to learn and connect.</p><span class="earn-tag"><i class="fas fa-coins"></i> $2–$8/session</span></div>
-          <div class="topic-card"><div class="icon"><i class="fas fa-globe"></i></div><div class="cat">Most Popular</div><h4>Culture &amp; Daily Life</h4><p>Share your local traditions, food, and festivals. Clients love authentic stories.</p><span class="earn-tag"><i class="fas fa-coins"></i> $2–$8/session + tips</span></div>
-          <div class="topic-card"><div class="icon"><i class="fas fa-heart"></i></div><div class="cat">Highest Demand</div><h4>Friendly Companionship</h4><p>Many clients simply want a genuine conversation. Listen, be kind, share a laugh.</p><span class="earn-tag"><i class="fas fa-coins"></i> $2–$8/session</span></div>
-          <div class="topic-card"><div class="icon"><i class="fas fa-lightbulb"></i></div><div class="cat">Advice &amp; Opinions</div><h4>Life Advice &amp; Stories</h4><p>People want your perspective on relationships, work, and life decisions.</p><span class="earn-tag"><i class="fas fa-coins"></i> $2–$8/session</span></div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Start Chatting</h3>
+            <p>Accept chat requests from foreigners. Work anytime — day or night.</p>
+            <div class="text-sm text-muted"><i class="fas fa-check-circle text-success"></i> 24/7 active clients</div>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Get Paid Instantly</h3>
+            <p>Withdraw to M-Pesa, Airtel Money, MTN, bank, or crypto instantly.</p>
+            <div class="text-sm text-muted"><i class="fas fa-check-circle text-success"></i> Daily payments</div>
+          </div>
         </div>
       </div>
     </section>
@@ -379,137 +321,117 @@
     <!-- Reviews -->
     <section class="section reviews-section" id="clients">
       <div class="container">
-        <div class="text-center">
-          <div class="badge" style="margin:0 auto 0.75rem;"><i class="fas fa-circle" style="font-size:0.4rem;"></i> Verified Client Reviews</div>
-          <h2 class="section-title">What clients <span class="gradient-text">say about it</span></h2>
+        <div class="text-center" style="text-align: center; margin-bottom: 30px;">
+          <div class="badge" style="margin: 0 auto 12px; display: inline-flex;">
+            <i class="fas fa-circle" style="font-size: 0.4rem;"></i> Verified Client Reviews
+          </div>
+          <h2 class="section-heading">What clients <span class="gradient-text">say about it</span></h2>
         </div>
-        <div style="overflow:hidden;margin-top:2rem;">
-          <div class="reviews-track" id="reviewsTrack">
-            <div class="review-card"><div class="stars">★★★★★</div><blockquote>"After retirement the silence at home was difficult. These conversations are completely genuine — chats about Kenyan markets, family traditions, even recipes."</blockquote><div class="footer"><img src="https://i.pravatar.cc/88?img=12" alt="" /><div><div class="name">James R., 52</div><div class="meta">London, UK · 42 chats</div></div><span class="badge">Verified</span></div></div>
-            <div class="review-card"><div class="stars">★★★★★</div><blockquote>"I was travelling to Tanzania and wanted real local knowledge. The conversations I had were priceless — I knew what to eat, where to avoid, and how to engage respectfully."</blockquote><div class="footer"><img src="https://i.pravatar.cc/88?img=5" alt="" /><div><div class="name">Emily T., 48</div><div class="meta">Chicago, USA · 18 chats</div></div><span class="badge">Verified</span></div></div>
-            <div class="review-card"><div class="stars">★★★★★</div><blockquote>"The loneliness after losing my wife was overwhelming. These chats are real — warm people who actually want to talk. It's been genuinely good for my mental health."</blockquote><div class="footer"><img src="https://i.pravatar.cc/88?img=32" alt="" /><div><div class="name">Robert M., 61</div><div class="meta">Toronto, Canada · 60+ chats</div></div><span class="badge">Verified</span></div></div>
-            <div class="review-card"><div class="stars">★★★★★</div><blockquote>"I was sceptical but these conversations are absolutely real. I've learned so much about daily life in Kenya — festivals, food, and local customs."</blockquote><div class="footer"><img src="https://i.pravatar.cc/88?img=22" alt="" /><div><div class="name">Sarah B., 44</div><div class="meta">Manchester, UK · 29 chats</div></div><span class="badge">Verified</span></div></div>
-            <div class="review-card"><div class="stars">★★★★★</div><blockquote>"Working from home, having a warm conversation from Africa breaks up my day beautifully. My chatter is thoughtful, funny, and genuinely interesting."</blockquote><div class="footer"><img src="https://i.pravatar.cc/88?img=35" alt="" /><div><div class="name">Marcus L., 39</div><div class="meta">Toronto, Canada · 15 chats</div></div><span class="badge">Verified</span></div></div>
-            <div class="review-card"><div class="stars">★★★★★</div><blockquote>"Planning a trip to Ghana next year. The conversations have been more useful than any guidebook — real, honest insights about places to visit."</blockquote><div class="footer"><img src="https://i.pravatar.cc/88?img=9" alt="" /><div><div class="name">David K., 55</div><div class="meta">New York, USA · 22 chats</div></div><span class="badge">Verified</span></div></div>
-            <!-- duplicates for seamless -->
-            <div class="review-card"><div class="stars">★★★★★</div><blockquote>"After retirement the silence at home was difficult. These conversations are completely genuine — chats about Kenyan markets, family traditions, even recipes."</blockquote><div class="footer"><img src="https://i.pravatar.cc/88?img=12" alt="" /><div><div class="name">James R., 52</div><div class="meta">London, UK · 42 chats</div></div><span class="badge">Verified</span></div></div>
-            <div class="review-card"><div class="stars">★★★★★</div><blockquote>"I was travelling to Tanzania and wanted real local knowledge. The conversations I had were priceless — I knew what to eat, where to avoid, and how to engage respectfully."</blockquote><div class="footer"><img src="https://i.pravatar.cc/88?img=5" alt="" /><div><div class="name">Emily T., 48</div><div class="meta">Chicago, USA · 18 chats</div></div><span class="badge">Verified</span></div></div>
+        <div style="overflow: hidden; margin-top: 1.5rem;">
+          <div class="reviews-track" id="reviewsTrack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ FAQ ═══════════════ -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="faq-inner">
+          <div class="faq-heading">Frequently asked questions</div>
+          <div class="faq-sub">Everything you need to know about earning on TaskPay.</div>
+          <div class="faq-item">
+            <button class="faq-q">What is TaskPay?<span class="faq-icon">+</span></button>
+            <div class="faq-a">TaskPay is an online chatting platform where Africans get paid to chat with international clients and withdraw earnings instantly to M-Pesa, MoMo, PayPal or bank.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How do I make money chatting online?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Sign up, get matched with international clients online, and earn as you chat. Withdraw your earnings to M-Pesa at anytime.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Is TaskPay legit?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Yes. TaskPay is trusted by 80,000+ Africans with verified withdrawal proof and 24/7 support.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How much time do I need to commit?<span class="faq-icon">+</span></button>
+            <div class="faq-a">There's no minimum. One 30-minute chat or several hours daily — you set your own schedule.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How much can I earn?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Majority of chatters earn $400–$1,500 per month. Your earnings depend on how active you are.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Which African countries can join?<span class="faq-icon">+</span></button>
+            <div class="faq-a">TaskPay is open across Africa — Kenya, Nigeria, Ghana, Uganda, Cameroon, Rwanda, Tanzania, South Africa and more.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Can I use my phone?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Yes — TaskPay is 100% mobile friendly. Chat and earn from anywhere using just your smartphone.</div>
           </div>
         </div>
-        <div class="safety">
-          <div class="icon">🔒</div>
-          <div><h4>Your privacy &amp; safety are our priority</h4><p>All interactions on TaskPay are kept confidential, and your personal information is never shared with chatters. All conversations must be handled within the platform for your safety and account protection.</p></div>
-        </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section faq-section" id="faq">
-      <div class="container">
-        <div class="text-center">
-          <div class="badge" style="margin:0 auto 0.75rem;"><i class="fas fa-circle" style="font-size:0.4rem;"></i> FAQ</div>
-          <h2 class="section-title">Common <span class="gradient-text">questions answered</span></h2>
-        </div>
-        <div class="faq-list" id="faqList"></div>
-      </div>
+    <!-- ═══════════════ FOOTER CTA ═══════════════ -->
+    <section class="footer-cta">
+      <h2>Ready to start earning?</h2>
+      <p>Create your account in 30 seconds and get matched with chatters waiting right now.</p>
+      <a href="https://mulaearn.com/register.php?ref=millionairemax" target="_blank" class="btn btn-primary btn-lg">
+        Create Your Chatting Account &nbsp;→
+      </a>
+      <div class="footer-trust">🔒 Free guidance · Instant payouts · 4.9★ trust score</div>
     </section>
 
-    <!-- Legal -->
-<section class="section legal-section" id="legal">
-  <div class="container">
-    <div class="text-center">
-      <div class="badge" style="margin:0 auto 0.75rem;">
-        <i class="fas fa-circle" style="font-size:0.4rem;"></i> 
-        Transparency
-      </div>
-      <h2 class="section-title">
-        Our <span class="gradient-text">policies & your rights</span>
-      </h2>
-      <p class="section-sub mx-auto">Complete transparency. Read our comprehensive policies to understand your rights, our obligations, and how we protect you every step of the way.</p>
-    </div>
-
-    <div class="legal-grid">
-      <!-- Terms of Service -->
-      <div class="legal-card" onclick="openLegal('terms')">
-        <div class="icon-wrapper">📄</div>
-        <h4>Terms of Service</h4>
-        <p class="description">Your rights as an earner and our mutual obligations for a safe, fair platform.</p>
-        <ul class="features">
-          <li><i class="fas fa-check-circle"></i> Eligibility & account registration</li>
-          <li><i class="fas fa-check-circle"></i> One-time activation fee structure</li>
-          <li><i class="fas fa-check-circle"></i> Payment & withdrawal policies</li>
-          <li><i class="fas fa-check-circle"></i> Code of conduct & platform rules</li>
-        </ul>
-        <span class="read-more">Read Full Terms <i class="fas fa-arrow-right"></i></span>
-      </div>
-
-      <!-- Privacy Policy -->
-      <div class="legal-card" onclick="openLegal('privacy')">
-        <div class="icon-wrapper">🔐</div>
-        <h4>Privacy Policy</h4>
-        <p class="description">How we collect, protect, and respect your personal data and privacy rights.</p>
-        <ul class="features">
-          <li><i class="fas fa-check-circle"></i> Data collection & usage transparency</li>
-          <li><i class="fas fa-check-circle"></i> We never sell your personal data</li>
-          <li><i class="fas fa-check-circle"></i> 256-bit SSL encryption protection</li>
-          <li><i class="fas fa-check-circle"></i> Your data access & deletion rights</li>
-        </ul>
-        <span class="read-more">Read Privacy Policy <i class="fas fa-arrow-right"></i></span>
-      </div>
-
-      <!-- Earnings Disclaimer -->
-      <div class="legal-card" onclick="openLegal('disclaimer')">
-        <div class="icon-wrapper">⚠️</div>
-        <h4>Earnings Disclaimer</h4>
-        <p class="description">Honest, transparent earning expectations before you register with us.</p>
-        <ul class="features">
-          <li><i class="fas fa-check-circle"></i> Realistic monthly income ranges</li>
-          <li><i class="fas fa-check-circle"></i> Factors affecting your earnings</li>
-          <li><i class="fas fa-check-circle"></i> No guaranteed income claims</li>
-          <li><i class="fas fa-check-circle"></i> Success stories & averages</li>
-        </ul>
-        <span class="read-more">Read Disclaimer <i class="fas fa-arrow-right"></i></span>
-      </div>
-    </div>
-  </div>
-</section>
-
-    <!-- CTA -->
-    <section class="cta-section">
-      <div class="container">
-        <h2>Start earning today.<br /><span style="background:linear-gradient(135deg,#7c3aed,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">From your phone.</span></h2>
-        <p>5 ways to earn from every conversation — hourly, per message, per session, tips, and daily rewards.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:center;">
-          <a href="chat" class="btn btn-success" style="background:#10b981;box-shadow:0 4px 16px rgba(16,185,129,0.3);"><i class="fas fa-comment-dots"></i> Chat & Earn Now</a>
-          <a href="https://Starhela.com/register.php?ref=MillionaireMax" target="_blank" class="btn" style="background:rgba(255,255,255,0.08);color:#fff;border:1px solid rgba(255,255,255,0.15);"><i class="fas fa-rocket"></i> Create Account</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer>
       <div class="container">
         <div class="footer-grid">
           <div>
-            <div class="footer-brand"><img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png" alt="" /><span>TASK<em style="color:#7c3aed;font-style:normal;">PAY</em></span></div>
-            <p class="footer-desc"><strong>TaskPay</strong> connects Africans with global chatting and online earning opportunities. Join thousands already earning daily from conversations, engagement, and simple online tasks.</p>
-            <div class="footer-contact"><span>📞 <a href="tel:+254725125473">+254 725 125 473</a></span><span>✉️ <a href="mailto:taskchatpay@gmail.com">taskchatpay@gmail.com</a></span></div>
+            <div class="footer-brand">
+              <img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png" alt="TaskPay Logo" />
+              <span>TASK<em style="color: var(--purple-400); font-style: normal;">PAY</em></span>
+            </div>
+            <p class="footer-desc">
+              <strong>TaskPay</strong> connects Africans with global chatting and online earning opportunities. Join thousands already earning daily from conversations, engagement, and simple online tasks.
+            </p>
+            <div class="footer-contact">
+              <span>📞 <a href="tel:+254725125473">+254 725 125 473</a></span><br/>
+              <span>✉️ <a href="mailto:taskchatpay@gmail.com">taskchatpay@gmail.com</a></span>
+            </div>
           </div>
-          <div class="footer-col"><h5>Explore</h5><div class="footer-links"><a href="#how">How It Works</a><a href="#earn">Ways to Earn</a><a href="#topics">Chat Topics</a><a href="#faq">FAQ</a></div></div>
-          <div class="footer-col"><h5>Get Started</h5><div class="footer-links"><a href="https://Starhela.com/register.php?ref=MillionaireMax" target="_blank">🚀 Register &amp; Start Earning</a><a href="https://starhela.com/login" target="_blank">📱 Login</a><a href="https://wa.me/254725125473" target="_blank">💬 WhatsApp Support</a></div><div style="margin-top:1rem;"><a href="https://Starhela.com/register.php?ref=MillionaireMax" target="_blank" class="btn btn-primary" style="font-size:0.8rem;padding:0.5rem 1.2rem;">Join TaskPay Today</a></div></div>
+          <div class="footer-col">
+            <h5>Explore</h5>
+            <div class="footer-links">
+              <a href="#how-it-works">How It Works</a>
+              <a href="#clients">Reviews</a>
+              <a href="#faq">FAQ</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Get Started</h5>
+            <div class="footer-links">
+              <a href="https://mulaearn.com/register.php?ref=MillionaireMax" target="_blank">🚀 Register &amp; Start Earning</a>
+              <a href="https://mulaearn.com/login" target="_blank">📱 Login</a>
+              <a href="https://wa.me/254725125473" target="_blank">💬 WhatsApp Support</a>
+            </div>
+          </div>
         </div>
         <div class="footer-bottom">
-          <span>© <span id="currentYear"></span> TaskPay · All rights reserved · <a href="https://starhela.com/register.php?ref=MillionaireMax" target="_blank" style="color:#7c3aed;">Register</a> · <a href="https://starhela.com/login" target="_blank" style="color:#7c3aed;">Login</a></span>
+          <span>© <span id="currentYear"></span> TaskPay · All rights reserved · 
+            <a href="https://mulaearn.com/register.php?ref=MillionaireMax" target="_blank">Register</a> · 
+            <a href="https://mulaearn.com/login" target="_blank">Login</a>
+          </span>
           <span>🌍 Trusted by users across Kenya, Tanzania &amp; Africa</span>
         </div>
       </div>
     </footer>
 
-    <!-- Floating WA -->
-    <a href="https://wa.me/254725125473" class="float-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <!-- ═══════════════ TICKER ═══════════════ -->
+    <div class="ticker">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
 
-    <!-- Cookie -->
-    <div class="cookie-bar" id="cookieBar"><p>We use cookies to improve your experience. By continuing, you agree to our policy.</p><div class="actions"><button class="decline" id="cookieNo">Decline</button><button class="accept" id="cookieOk">Accept All</button></div></div>
+    <!-- ═══════════════ TOASTS ═══════════════ -->
+    <div class="toast-wrap" id="toastWrap"></div>
 
     <script src="script.js"></script>
   </body>
