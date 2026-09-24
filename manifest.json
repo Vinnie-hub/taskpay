@@ -1,0 +1,25 @@
+{
+  "name": "TaskPay Kenya",
+  "short_name": "taskpay",
+  "description": "Connect and chat online and earn money",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

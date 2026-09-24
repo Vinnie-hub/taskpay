@@ -208,6 +208,8 @@
         ]
       }
     </script>
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f766e" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -216,6 +218,11 @@
       <i class="fab fa-whatsapp"></i>
       <span class="whatsapp-tooltip">Need help? Chat with us!</span>
     </a>
+    <!-- Install Button -->
+  <button id="installBtn" type="button" aria-label="Install TaskPay" hidden>
+    <img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1779053048/taskpay-logo_wtn6lq.png" alt="TaskPay" />
+    📲 Install App
+  </button>
     <!-- ═══════════════ HEADER ═══════════════ -->
     <header class="header">
       <div class="container header-inner">
@@ -254,7 +261,7 @@
           <div class="hero-buttons">
             <a href="chat" class="btn btn-success btn-lg"><i class="fas fa-comment-dots"></i> Chat Now</a>
             <a href="https://mulaearn.com/register.php?ref=MillionaireMax" target="_blank" class="btn btn-primary btn-lg"><i class="fas fa-user-plus"></i> Create Account</a>
-          </div>
+                      </div>
           <div class="hero-flags">
             <span class="flag">🇰🇪 Kenya <strong>KSH 1K–2K</strong></span>
             <span class="flag">🇺🇬 Uganda <strong>UGX 50K–70K</strong></span>

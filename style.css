@@ -73,11 +73,37 @@
       .btn-primary:hover { transform: translateY(-2px); }
       .btn-success { background: linear-gradient(135deg, var(--teal-700), var(--teal-500)); color: white; box-shadow: 0 6px 18px rgba(14,124,123,0.25); }
       .btn-success:hover { transform: translateY(-2px); }
-      .btn-lg { padding: 15px 28px; font-size: 16px; border-radius: var(--radius-lg); }
+            .btn-lg { padding: 15px 28px; font-size: 16px; border-radius: var(--radius-lg); }
       @media (max-width: 480px) { 
         .btn { padding: 10px 18px; font-size: 14px; }
         .btn-lg { padding: 14px 20px; font-size: 15px; width: 100%; }
       }
+/* PWA install button — revealed only when the browser permits installation */
+      #installBtn {
+        position: fixed;
+        right: 20px;
+        bottom: 132px;
+        z-index: 999;
+        background: linear-gradient(135deg, var(--purple-600), #a855f7);
+        color: white;
+        border: none;
+        padding: 12px 22px;
+        border-radius: 50px;
+        font-family: 'Inter', sans-serif;
+        font-weight: 700;
+        font-size: 14px;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35);
+        cursor: pointer;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      #installBtn:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(124, 58, 237, 0.5); }
+      #installBtn:focus-visible { outline: 3px solid rgba(216, 180, 254, 0.9); outline-offset: 3px; }
+      #installBtn[hidden] { display: none; }
+      #installBtn img { width: 22px; height: 22px; border-radius: 50%; object-fit: contain; background: white; padding: 2px; }
+
       .whatsapp-float {
         position: fixed;
         bottom: 60px;
@@ -124,7 +150,8 @@
         0%, 100% { transform: translateY(0); }
         50% { transform: translateY(-5px); }
       }
-      @media (max-width: 480px) {
+@media (max-width: 480px) {
+        #installBtn { right: 12px; bottom: 112px; padding: 10px 16px; }
         .whatsapp-float {
           width: 50px;
           height: 50px;

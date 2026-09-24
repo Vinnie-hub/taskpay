@@ -1,4 +1,53 @@
 (function() {
+        // =============== PWA INSTALL ===============
+        const installButton = document.getElementById('installBtn');
+        const installHint = document.getElementById('installAppHint');
+        let deferredInstallPrompt;
+        const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
+        const isIos = /iphone|ipad|ipod/i.test(window.navigator.userAgent);
+
+        function setInstallMessage(message) {
+          if (installHint) installHint.textContent = message;
+        }
+
+        if (isStandalone && installButton) {
+          installButton.hidden = true;
+          setInstallMessage('TaskPay is installed on this device.');
+        }
+
+        window.addEventListener('beforeinstallprompt', (event) => {
+          event.preventDefault();
+          deferredInstallPrompt = event;
+          if (installButton) installButton.hidden = false;
+        });
+
+        if (installButton) {
+          installButton.addEventListener('click', async () => {
+            if (deferredInstallPrompt) {
+              deferredInstallPrompt.prompt();
+              const { outcome } = await deferredInstallPrompt.userChoice;
+              deferredInstallPrompt = null;
+              setInstallMessage(outcome === 'accepted' ? 'Installing TaskPay…' : 'Install TaskPay whenever you are ready.');
+              return;
+            }
+
+            setInstallMessage(isIos ? 'In Safari, tap Share, then choose “Add to Home Screen”.' : 'Open your browser menu and choose “Install app” or “Add to home screen”.');
+          });
+        }
+
+        window.addEventListener('appinstalled', () => {
+          if (installButton) installButton.hidden = true;
+          setInstallMessage('TaskPay is installed on this device.');
+        });
+
+        if ('serviceWorker' in navigator) {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js').catch(() => {
+              setInstallMessage('Install is available when TaskPay is opened over a secure connection.');
+            });
+          });
+        }
+
         // Set current year
         document.getElementById('currentYear').textContent = new Date().getFullYear();
 
