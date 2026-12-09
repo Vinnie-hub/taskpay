@@ -106,9 +106,10 @@
             '<a href="mailto:' + config.supportEmail + '">' + config.supportEmail + "</a>" +
             '<a href="' + config.whatsappUrl + '"' + EXTERNAL + ">WhatsApp support</a></div>" +
         "</div>" +
-        '<div class="site-footer__legal"><span>© ' + new Date().getFullYear() + " TaskPay (" + config.domain + ")</span>" +
-        "<span>Disclaimer: TaskPay is powered by LipaHub. Accounts are created and managed . Hotel photos are illustrative.</span></div>" +
-      "</div>";
+        `<div class="site-footer__legal">
+    <span>© ${new Date().getFullYear()} TaskPay (${config.domain})</span>
+  </div>
+</div>`;
   }
 
   /** Point every [data-lipahub] link on the page at the URLs in config.js. */
