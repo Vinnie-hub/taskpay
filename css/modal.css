@@ -1,0 +1,131 @@
+/* =============================================================
+   Dialogs (bottom sheet on phones), review forms, sign-up prompt
+   and the install button
+   ============================================================= */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  overflow-y: auto;
+  background: rgb(10 22 45 / 0.55);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+.review-modal {
+  position: relative;
+  width: min(100%, 520px);
+  max-height: min(90vh, 820px);
+  padding: 28px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 30px 80px -20px rgb(10 22 45 / 0.5);
+}
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  background: var(--bg);
+  border-radius: 50%;
+  color: var(--ink-soft);
+  transition: background-color 0.15s;
+}
+.modal-close:hover { background: var(--line); }
+.modal-close svg { width: 18px; height: 18px; }
+
+.modal-app { display: flex; align-items: center; gap: 14px; padding-right: 44px; }
+.modal-app .brand-mark { width: 52px; height: 52px; }
+.modal-app h2 { font-size: 1.25rem; font-weight: 750; letter-spacing: -0.02em; }
+.modal-app p { margin-top: 2px; color: var(--muted); font-size: 0.875rem; }
+
+.modal-score { display: flex; align-items: center; gap: 16px; margin: 20px 0; padding: 14px 16px; background: var(--bg); border-radius: var(--radius-sm); }
+.modal-score > strong { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.03em; }
+.modal-score > div { display: flex; flex-direction: column; gap: 4px; }
+.modal-score > div > span:last-child { color: var(--muted); font-size: 0.8125rem; }
+
+.modal-reviews { padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.modal-reviews h3, .review-form h3 { margin-bottom: 10px; font-size: 0.9375rem; font-weight: 700; }
+.modal-muted { color: var(--muted); font-size: 0.8125rem; line-height: 1.6; }
+.modal-review { padding: 12px 0; border-top: 1px solid var(--line); }
+.modal-review > div { display: flex; align-items: center; justify-content: space-between; font-size: 0.875rem; }
+.modal-review > p { margin: 8px 0; color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.6; }
+
+/* Hotel dialog */
+.modal-kicker { margin-bottom: 4px; padding-right: 44px; color: var(--muted); font-size: 0.8125rem; font-weight: 650; }
+.hotel-review-modal h2 { margin: 0 0 6px; padding-right: 44px; font-size: 1.375rem; font-weight: 750; letter-spacing: -0.02em; line-height: 1.25; }
+.hotel-review-modal > .hotel-location { margin-bottom: 18px; }
+.hotel-review-list { margin-bottom: 18px; }
+.hotel-review-list > h3 { margin-bottom: 8px; font-size: 0.9375rem; font-weight: 700; }
+.hotel-review-entry { padding: 12px 0; border-top: 1px solid var(--line); }
+.hotel-review-entry strong { font-size: 0.875rem; }
+.hotel-review-entry p { margin-top: 6px; color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.6; }
+.hotel-stars { display: flex; gap: 2px; margin-top: 4px; color: var(--gold); }
+.hotel-stars svg { width: 14px; height: 14px; }
+
+/* Review form (only shown when allowGuestReviews is on) */
+.review-form { display: flex; flex-direction: column; gap: 10px; padding-top: 18px; }
+.review-form h3 { margin-bottom: 0; }
+.form-label { margin-top: 4px; color: var(--ink-soft); font-size: 0.8125rem; font-weight: 700; }
+.review-form > textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  resize: vertical;
+}
+.review-form > textarea:focus { outline: 0; border-color: var(--primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 18%, transparent); }
+.rating-picker { display: flex; gap: 4px; margin-left: -6px; }
+.rating-picker button { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; color: var(--line-strong); }
+.rating-picker button.chosen { color: var(--gold); }
+.rating-picker svg { width: 26px; height: 26px; }
+.form-error { color: var(--danger); font-size: 0.875rem; }
+.form-success { display: flex; align-items: center; gap: 6px; color: #0a6b3b; font-size: 0.9375rem; }
+.form-success svg { width: 16px; height: 16px; }
+.submit-review { margin-top: 4px; }
+
+/* Sign-up / sign-in prompt */
+.auth-prompt { margin-top: 18px; padding: 20px; background: var(--primary-tint); border-radius: var(--radius); }
+.auth-prompt h3 { margin-bottom: 6px; font-size: 1.0625rem; font-weight: 700; }
+.auth-prompt p { margin-bottom: 16px; color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.6; }
+.auth-prompt__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Install button (only appears when the browser can install the app) */
+.install-pill {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  background: var(--ink);
+  border-radius: 999px;
+  box-shadow: 0 12px 30px -8px rgb(15 35 71 / 0.5);
+  color: #fff;
+}
+.install-pill__button { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 8px 0 18px; font-size: 0.9375rem; font-weight: 700; }
+.install-pill__button svg { width: 18px; height: 18px; }
+.install-pill__close { display: grid; place-items: center; width: 44px; height: 48px; padding-right: 6px; color: #b8c6de; }
+.install-pill__close svg { width: 16px; height: 16px; }
+
+@media (max-width: 560px) {
+  .modal-backdrop { align-items: end; padding: 0; }
+  .review-modal {
+    width: 100%;
+    max-height: 92vh;
+    max-height: 92dvh;
+    padding: 24px 20px calc(24px + env(safe-area-inset-bottom));
+    border-radius: 24px 24px 0 0;
+  }
+  .auth-prompt__actions .btn { flex: 1 1 100%; }
+}

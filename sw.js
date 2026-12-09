@@ -1,57 +1,76 @@
-const CACHE_NAME = "taskpay-app-v5";
-
-const FILES_TO_CACHE = [
-  "./",
+/* Offline cache for the app shell (pages, CSS, JS, small icons). Photos are cached as they are viewed.
+   Bump CACHE when you change the SHELL list so visitors get the new files. */
+const CACHE = "taskpay-v2";
+const SHELL = [
+  "apps.html",
+  "assets/icons/apple-touch-icon.png",
+  "assets/icons/apps/google.svg",
+  "assets/icons/apps/instagram.svg",
+  "assets/icons/apps/whatsapp.svg",
+  "assets/icons/favicon-16.png",
+  "assets/icons/favicon-32.png",
+  "assets/icons/favicon.ico",
+  "assets/icons/icon-192.png",
+  "assets/images/brand/logo-mark-96.webp",
+  "css/base.css",
+  "css/cards.css",
+  "css/footer.css",
+  "css/header.css",
+  "css/hero.css",
+  "css/modal.css",
+  "hotels.html",
   "index.html",
-  "style.css",
-  "script.js",
-  "manifest.json",
-  "assets/taskpay-logo-160.webp",
-  "assets/taskpay-favicon-192.webp",
-  "assets/taskpay-hero-1000.webp",
-  "assets/hero-bg.webp",
+  "js/components/app-catalog.js",
+  "js/components/app-review-modal.js",
+  "js/components/auth-gate.js",
+  "js/components/brand-mark.js",
+  "js/components/hotel-grid.js",
+  "js/components/hotel-review-modal.js",
+  "js/components/install-rail.js",
+  "js/components/latest-reviews.js",
+  "js/components/modal.js",
+  "js/components/site-shell.js",
+  "js/components/video-guide.js",
+  "js/config.js",
+  "js/data/apps.js",
+  "js/data/hotels.js",
+  "js/data/reviews.js",
+  "js/pages/apps.js",
+  "js/pages/home.js",
+  "js/pages/hotels.js",
+  "js/services/storage.js",
+  "js/state.js",
+  "js/utils.js",
+  "manifest.webmanifest"
 ];
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(FILES_TO_CACHE)));
-  self.skipWaiting();
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches
-      .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))),
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
 
 self.addEventListener("fetch", (event) => {
-  const req = event.request;
-  if (req.method !== "GET") return;
-
-  const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return; // let CDN fonts/icons use the browser cache
-
-  // Pages: network first, fall back to the cached shell when offline
-  if (req.mode === "navigate") {
-    event.respondWith(fetch(req).catch(() => caches.match("index.html")));
-    return;
-  }
-
-  // Everything else: serve cached copy fast, refresh it in the background
+  const request = event.request;
+  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
   event.respondWith(
-    caches.match(req).then((cached) => {
-      const network = fetch(req)
-        .then((res) => {
-          if (res.ok) {
-            const copy = res.clone();
-            caches.open(CACHE_NAME).then((c) => c.put(req, copy));
+    caches.match(request).then((cached) => {
+      const network = fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy));
           }
-          return res;
+          return response;
         })
         .catch(() => cached);
       return cached || network;
-    }),
+    })
   );
 });

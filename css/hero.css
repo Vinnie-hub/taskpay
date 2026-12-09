@@ -1,0 +1,81 @@
+/* =============================================================
+   Hero (home) and page hero (hotels / apps)
+   Copy on the left, the TaskPay banner on the right. On small
+   screens the banner comes first and the copy stacks below it.
+   ============================================================= */
+
+.hero { padding-block: clamp(20px, 4vw, 56px) clamp(8px, 2vw, 24px); }
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+}
+.hero__copy { max-width: 540px; }
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 6px 14px 6px 10px;
+  background: var(--green-tint);
+  border-radius: 999px;
+  color: #0a6b3b;
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+.hero-badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.hero h1 {
+  font-size: clamp(2.125rem, 5.2vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.hero__lead {
+  margin-top: 18px;
+  max-width: 48ch;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.6vw, 1.125rem);
+  line-height: 1.7;
+}
+.hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.hero__note { margin-top: 18px; color: var(--muted); font-size: 0.9375rem; }
+.hero__note a { white-space: nowrap; color: var(--primary-strong); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+
+.hero__media { position: relative; }
+.hero__media img {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  background: var(--primary-tint);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+/* Smaller heading on hotels / apps */
+.hero--page { padding-block: clamp(16px, 3vw, 40px) 0; }
+.hero--page h1 { font-size: clamp(1.875rem, 4vw, 2.75rem); }
+.hero--page .hero__lead { margin-top: 14px; }
+
+@media (max-width: 759px) {
+  .hero__grid { grid-template-columns: 1fr; gap: 24px; }
+  .hero__media { order: -1; }
+  .hero__copy { max-width: none; }
+  .hero__media img { border-radius: 20px; }
+}
+@media (max-width: 560px) {
+  .hero { padding-top: 12px; }
+  .hero__media { margin-inline: calc(var(--gutter) * -0.5); }
+  .hero__media img { border-radius: 18px; }
+  .hero__actions { display: grid; grid-template-columns: 1fr; }
+  .hero__actions .btn { width: 100%; }
+  .hero__lead { margin-top: 14px; }
+}

@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-<url>
-  <loc>https://taskpay.co.ke/</loc>
-  <lastmod>2026-10-24</lastmod>
-</url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://taskpay.co.ke/</loc></url>
+  <url><loc>https://taskpay.co.ke/hotels.html</loc></url>
+  <url><loc>https://taskpay.co.ke/apps.html</loc></url>
 </urlset>

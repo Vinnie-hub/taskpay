@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hotels — TaskPay</title>
+  <meta name="description" content="Browse luxury hotels around the world by country, preview rooms, pools and dining, and sign up to write a review.">
+  <meta name="application-name" content="TaskPay">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://taskpay.co.ke/hotels.html">
+  <meta name="theme-color" content="#ffffff">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaskPay">
+  <meta property="og:title" content="Hotels — TaskPay">
+  <meta property="og:description" content="Browse luxury hotels around the world by country, preview rooms, pools and dining, and sign up to write a review.">
+  <meta property="og:url" content="https://taskpay.co.ke/hotels.html">
+  <meta property="og:image" content="https://taskpay.co.ke/assets/images/brand/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hotels — TaskPay">
+  <meta name="twitter:description" content="Browse luxury hotels around the world by country, preview rooms, pools and dining, and sign up to write a review.">
+  <meta name="twitter:image" content="https://taskpay.co.ke/assets/images/brand/og-image.jpg">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar" id="siteHeader"></header>
+  <main id="main">
+
+    <section class="hero hero--page">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1>Hotels worth experiencing.</h1>
+          <p class="hero__lead">Browse hotels by country, preview rooms, pools and dining, then write a review of your stay.</p>
+          <p class="hero__note">Writing a review needs an active account. <a href="https://lipahub.com/register.php" data-lipahub="register" target="_blank" rel="noopener noreferrer">Sign up</a> or <a href="https://lipahub.com/login.php" data-lipahub="login" target="_blank" rel="noopener noreferrer">sign in</a>.</p>
+        </div>
+        <div class="hero__media">
+          <img src="assets/images/brand/hero-hotels-960.webp" srcset="assets/images/brand/hero-hotels-640.webp 640w, assets/images/brand/hero-hotels-960.webp 960w, assets/images/brand/hero-hotels-1280.webp 1280w" sizes="(max-width: 759px) 100vw, (max-width: 1100px) 46vw, 560px" width="1280" height="1024" alt="TaskPay hotel ratings and reviews: a tropical resort pool with palm trees." fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="hotels-title">
+      <div class="container">
+        <div class="toolbar">
+          <label class="search-box">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+            <span class="sr-only">Search hotels</span>
+            <input id="hotelSearch" type="search" placeholder="Search hotels, cities or countries" autocomplete="off">
+          </label>
+          <label class="select-box">
+            <span class="sr-only">Filter by country</span>
+            <select id="countryFilter"></select>
+          </label>
+        </div>
+        <div class="section-head">
+          <h2 id="hotels-title">All hotels</h2>
+          <span class="app-count" id="hotelCount"></span>
+        </div>
+        <div class="hotel-grid" id="hotelGrid"></div>
+        <div class="empty-results" id="hotelEmpty" hidden>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+          <h3>No hotels found</h3>
+          <p>Try a different name, city or country.</p>
+        </div>
+        <div class="section-actions"><button type="button" class="btn btn--secondary" id="hotelMore">Show more hotels <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="siteFooter"></footer>
+  <noscript><p class="noscript">TaskPay needs JavaScript to load hotels, apps and reviews.</p></noscript>
+  <div id="installRoot"></div>
+  <script src="js/config.js"></script>
+  <script src="js/data/apps.js"></script>
+  <script src="js/data/hotels.js"></script>
+  <script src="js/data/reviews.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/services/storage.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/components/modal.js"></script>
+  <script src="js/components/brand-mark.js"></script>
+  <script src="js/components/auth-gate.js"></script>
+  <script src="js/components/hotel-grid.js"></script>
+  <script src="js/components/hotel-review-modal.js"></script>
+  <script src="js/components/install-rail.js"></script>
+  <script src="js/components/site-shell.js"></script>
+  <script src="js/pages/hotels.js"></script>
+</body>
+</html>
