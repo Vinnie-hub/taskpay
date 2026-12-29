@@ -4,7 +4,7 @@
 (function (TaskPay) {
   "use strict";
 
-  const { icons, star, escapeHtml } = TaskPay.utils;
+  const { icons, star, escapeHtml, priceMarkup } = TaskPay.utils;
 
   function stars(rating) {
     let out = "";
@@ -51,6 +51,7 @@
         '<p class="modal-kicker">Hotel review</p>' +
         '<h2 id="hotel-review-title">' + escapeHtml(hotel.name) + "</h2>" +
         TaskPay.hotelGrid.locationMarkup(hotel.location) +
+        priceMarkup(hotel.price) +
         '<div class="hotel-review-list"><h3>Reviews</h3><div data-list></div>' +
         '<button type="button" class="text-link" data-more hidden></button>' +
         '</div>' +

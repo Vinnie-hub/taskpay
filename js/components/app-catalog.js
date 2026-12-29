@@ -6,7 +6,7 @@
   "use strict";
 
   const { state } = TaskPay;
-  const { starLine, formatRateCount, escapeHtml, qs } = TaskPay.utils;
+  const { starLine, formatRateCount, escapeHtml, priceMarkup, qs } = TaskPay.utils;
 
   function cardMarkup(app, index) {
     const summary = state.getSummary(app.id);
@@ -16,8 +16,9 @@
         '<span class="rating-count">' + formatRateCount(summary.count) + "</span>"
       : "";
     return (
-      '<button type="button" class="app-card" data-app="' + app.id + '" aria-label="Rate ' + escapeHtml(app.name) + '">' +
-        '<div class="app-card-top">' + TaskPay.brandMark(app) + "</div>" +
+      '<button type="button" class="app-card" data-app="' + app.id + '" aria-label="Rate ' + escapeHtml(app.name) +
+        (typeof app.price === "number" ? ", " + escapeHtml(TaskPay.config.currency + app.price + " " + TaskPay.config.priceUnit) : "") + '">' +
+        '<div class="app-card-top">' + TaskPay.brandMark(app) + priceMarkup(app.price) + "</div>" +
         "<h3>" + escapeHtml(app.name) + "</h3>" +
         '<p class="app-category">' + escapeHtml(app.category) + "</p>" +
         '<p class="app-summary">' + escapeHtml(app.summary) + "</p>" +

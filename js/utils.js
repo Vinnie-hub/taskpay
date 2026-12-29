@@ -60,6 +60,16 @@
     return n + " " + (n === 1 ? "Rate" : "Rates");
   }
 
+  /** Price block, e.g. "$8 per review". Empty when there is no price. */
+  function priceMarkup(price) {
+    if (typeof price !== "number") return "";
+    const { currency, priceUnit } = TaskPay.config;
+    return (
+      '<span class="price"><span class="price-amount">' + escapeHtml(currency + price.toLocaleString("en-US")) +
+      '</span> <span class="price-unit">' + escapeHtml(priceUnit) + "</span></span>"
+    );
+  }
+
   /** Parse an HTML string into a single element. */
   function html(markup) {
     var tpl = document.createElement("template");
@@ -80,6 +90,7 @@
     icons: icons,
     star: star,
     starLine: starLine,
+    priceMarkup: priceMarkup,
     escapeHtml: escapeHtml,
     formatRateCount: formatRateCount,
     html: html,

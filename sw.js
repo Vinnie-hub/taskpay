@@ -1,6 +1,6 @@
 /* Offline cache for the app shell (pages, CSS, JS, small icons). Photos are cached as they are viewed.
    Bump CACHE when you change the SHELL list so visitors get the new files. */
-const CACHE = "taskpay-v2";
+const CACHE = "taskpay-v3";
 const SHELL = [
   "apps.html",
   "assets/icons/apple-touch-icon.png",

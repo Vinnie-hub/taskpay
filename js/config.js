@@ -34,6 +34,10 @@
     appLogos: ["whatsapp", "google", "instagram"],
     homeHotels: 6,
     homeApps: 6,
-    hotelsPerPage: 12
+    hotelsPerPage: 12,
+
+    // How the "price" in js/data/hotels.js and apps.js is shown.
+    currency: "$",
+    priceUnit: "per review"
   };
 })((window.TaskPay = window.TaskPay || {}));

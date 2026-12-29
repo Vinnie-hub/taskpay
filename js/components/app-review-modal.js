@@ -6,7 +6,7 @@
   "use strict";
 
   const { state } = TaskPay;
-  const { icons, starLine, escapeHtml, formatRateCount } = TaskPay.utils;
+  const { icons, starLine, escapeHtml, formatRateCount, priceMarkup } = TaskPay.utils;
 
   function reviewMarkup(review) {
     return (
@@ -42,6 +42,7 @@
       body:
         '<div class="modal-app">' + TaskPay.brandMark(app) +
           '<div><h2 id="review-title">' + escapeHtml(app.name) + "</h2><p>" + escapeHtml(app.category) + "</p></div></div>" +
+        priceMarkup(app.price) +
         '<div class="modal-score">' +
           "<strong>" + (summary.count ? summary.average.toFixed(1) : "—") + "</strong>" +
           "<div>" + starLine(summary.average) + "<span>" +

@@ -81,22 +81,34 @@
   font-size: 0.9375rem;
   line-height: 1.55;
 }
-.hotel-card .rate-now-cta {
+.hotel-card-foot {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  width: 100%;
-  min-height: 48px;
+  justify-content: space-between;
+  gap: 4px 12px;
+  min-height: 56px;
   margin-top: auto;
-  padding: 0;
   border-top: 1px solid var(--line);
+}
+.hotel-card .rate-now-cta {
+  min-height: 48px;
+  padding: 0;
   color: var(--primary-strong);
   font-size: 0.9375rem;
   font-weight: 650;
   text-align: left;
 }
-.hotel-card-copy > p + .rate-now-cta { margin-top: 14px; }
+.hotel-card-copy > p + .hotel-card-foot { margin-top: 14px; }
 .hotel-card .rate-now-cta:hover { text-decoration: underline; text-underline-offset: 3px; }
 .hotel-card .rate-now-cta svg { display: none; }
+
+/* ---------- Price ---------- */
+.price { display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+.price-amount { color: var(--ink); font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.price-unit { color: var(--muted); font-size: 0.75rem; }
+.app-card-top .price { flex-direction: column; align-items: flex-end; gap: 0; line-height: 1.25; }
+.review-modal .price { display: flex; margin-block: 10px 16px; }
 
 /* ---------- App cards ---------- */
 .app-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }

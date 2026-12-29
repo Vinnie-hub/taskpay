@@ -5,7 +5,7 @@
 (function (TaskPay) {
   "use strict";
 
-  const { icons, escapeHtml, qs } = TaskPay.utils;
+  const { icons, escapeHtml, priceMarkup, qs } = TaskPay.utils;
 
   const view = { query: "", country: "", shown: 0 };
   let options = {};
@@ -35,7 +35,9 @@
           locationMarkup(hotel.location) +
           "<h3>" + escapeHtml(hotel.name) + "</h3>" +
           "<p>" + escapeHtml(hotel.description) + "</p>" +
-          '<button type="button" class="rate-now-cta" data-hotel="' + hotel.id + '">Write a review</button>' +
+          '<div class="hotel-card-foot">' + priceMarkup(hotel.price) +
+            '<button type="button" class="rate-now-cta" data-hotel="' + hotel.id + '">Write a review</button>' +
+          "</div>" +
         "</div>" +
       "</article>"
     );
